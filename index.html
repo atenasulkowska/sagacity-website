@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sagacity - Rozliczenia Niani</title>
+<style>
+body {font-family: Arial, sans-serif;margin:0;padding:0;background:#f9f9f9;color:#333;}
+header {background:#1a1f71;color:white;padding:40px 20px;text-align:center;}
+header svg {width:80px;height:auto;display:block;margin:0 auto 15px;}
+header h1 {margin:0;font-size:2em;}
+header p {margin:10px 0 0;font-size:1.2em;}
+main {padding:40px 20px;max-width:900px;margin:0 auto;}
+section {margin-bottom:40px;}
+h2 {color:#1a1f71;margin-bottom:15px;}
+ul.steps {list-style:none;padding:0;}
+ul.steps li {margin-bottom:15px;padding-left:25px;position:relative;}
+ul.steps li::before {content:"✔";position:absolute;left:0;color:#f5b700;}
+form {display:flex;flex-direction:column;}
+form input,form button {padding:10px;margin-bottom:15px;font-size:1em;}
+form button {background:#1a1f71;color:white;border:none;cursor:pointer;}
+form button:hover {background:#333c99;}
+footer {background:#222;color:#ccc;padding:20px;text-align:center;}
+footer a {color:#f5b700;text-decoration:none;}
+@media (max-width:600px){header h1{font-size:1.5em;}header svg{width:60px;}}
+</style>
+</head>
+<body>
+
+<header>
+  <!-- Logo SVG sowy z S + wykres w skrzydłach -->
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <!-- Sowa stylizowana na literę S -->
+    <path d="M50,10 C70,10 70,50 50,50 C30,50 30,90 50,90" stroke="#f5b700" stroke-width="4" fill="none"/>
+    <!-- Wykres rosnący w skrzydłach -->
+    <polyline points="35,60 45,50 55,55 65,45 75,50" stroke="#f5b700" stroke-width="2" fill="none"/>
+    <!-- Oczy sowy -->
+    <circle cx="45" cy="35" r="3" fill="#f5b700"/>
+    <circle cx="55" cy="35" r="3" fill="#f5b700"/>
+  </svg>
+  <h1>Sagacity</h1>
+  <p>Rozliczamy nianie z umów uaktywniających – szybko i bez stresu</p>
+</header>
+
+<main>
+  <section>
+    <h2>Jak to działa</h2>
+    <ul class="steps">
+      <li>Wypełnij formularz z danymi niani i umowy</li>
+      <li>My przygotujemy rozliczenie i dokumenty</li>
+      <li>Otrzymasz gotowe zestawienie do podpisu</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Dlaczego warto wybrać Sagacity</h2>
+    <ul class="steps">
+      <li>Doświadczenie w rachunkowości i doradztwie finansowym</li>
+      <li>Bezpieczeństwo danych i zgodność z przepisami</li>
+      <li>Szybka obsługa i prosty proces</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Rozlicz nianię</h2>
+    <form>
+      <input type="text" placeholder="Imię i nazwisko niani" required>
+      <input type="text" placeholder="PESEL niani" required>
+      <input type="number" placeholder="Kwota wynagrodzenia" required>
+      <input type="number" placeholder="Liczba godzin" required>
+      <input type="text" placeholder="Imię i nazwisko rodzica/płatnika" required>
+      <input type="email" placeholder="Email kontaktowy" required>
+      <button type="submit">Wyślij dane do rozliczenia</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>Sagacity &copy; 2026 | <a href="#">Polityka prywatności</a></p>
+</footer>
+
+</body>
+</html>
